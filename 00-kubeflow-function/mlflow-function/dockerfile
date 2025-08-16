@@ -1,0 +1,4 @@
+FROM harbor.euso.kr/base/demo:base
+
+WORKDIR /workspace
+COPY . /workspace/
